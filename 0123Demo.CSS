@@ -1,0 +1,45 @@
+.card{
+    width: 300px;
+    height: 150px;
+    background-color: azure;
+    border-radius: 10px;
+}
+
+.card:active{
+    width: 300px;
+    height: 350px;
+    background-color: violet;
+    transition: all 0.5s ease;
+}
+
+.square{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(193, 171, 226);
+    transition: all 0.5s ease;
+}
+.square:hover{
+    background-color: rgb(95, 53, 154);
+    transform: scale(1.5) rotate(10deg);
+}
+
+.one{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 174, 255);
+}
+
+.two{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(222, 115, 166);
+
+}
+
+.flexDemo{
+    border: solid black 1px;
+    width: 50%;
+    height: 500px;
+    display: flex;
+    align-items: flex-end;
+}

@@ -1,0 +1,50 @@
+.item1{
+  width: 100px;
+  height: 80px;
+  background-color: rgb(222, 67, 67);
+  color: aliceblue;
+}
+.item2{
+  width: 100px;
+  height: 40px;
+  background-color: rgb(233, 140, 58);
+  color: aliceblue;
+  align-self: self-end;
+}
+.item3{
+  width: 100px;
+  height: 40px;
+  background-color: rgb(199, 189, 61);
+  color: aliceblue;
+  align-self: center;
+  margin: 0px 10px;
+  position: fixed;
+  right: 10%;
+  top: 5%;
+}
+.item4{
+  width: 100px;
+  height: 40px;
+  background-color: rgb(141, 221, 171);
+  color: aliceblue;
+}
+.item5{
+  width: 100px;
+  height: 80px;
+  background-color: rgb(131, 181, 242);
+  color: aliceblue;
+  align-self: self-end;
+}
+.outer{
+  margin-bottom: 10px;
+}
+.bgBox{
+  height: 300px;
+  border: 5px solid rgb(81, 129, 232);
+  background-image:url("./images.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: 30% 60%;
+
+
+}
